@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Options preview files (not needed for client)
+home-design/cta-opciones.html
+home-design/img-opciones.html
+home-design/hero-opciones.html
